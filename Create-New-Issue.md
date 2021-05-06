@@ -1,0 +1,35 @@
+ここでは、 `jaoafa/MyMaid4` リポジトリへ「TPDeny 機能を作ってほしい」という要望を送るとして解説します。
+
+- 「イシュー (issue)」とは、 バグなどの問題点を開発者に伝えたり新機能の提案をする場所、またはそのシステムのことを指します。
+- 「リポジトリ (repository)」とは、そのアプリケーションなどのプロジェクトのソースコードなどがある場所のことを指します。例えば `MyMaid4` や `jaoweb` などです。
+
+MyMaid4以外のリポジトリは以下の通りです。
+
+- [jaoafa/jaoweb](https://github.com/jaoafa/jaoweb): `jaoafa.com` Webサイトのリポジトリ
+- [jaoafa/jaoweb-docs](https://github.com/jaoafa/jaoweb-docs): `jaoafa.com` Webサイトの記事リポジトリ
+- [jaoafa/jMS-Resource-Pack](https://github.com/jaoafa/jMS-Resource-Pack): Minecraftサーバリソースパックのリポジトリ
+- [jaoafa/JDA-VCSpeaker](https://github.com/jaoafa/JDA-VCSpeaker): `#vc` の読み上げをする `VCSpeaker` のリポジトリ
+
+**GitHub アカウントがない場合は jao Minecraft Server 内で `/bug` コマンドを実行してバグ報告を行ってください。*GitHub アカウントがある場合はなるべく Issue での報告をお願いします**
+
+## 1. リポジトリのページにアクセスし、Issue一覧ページを開きます
+
+![リポジトリページ](https://i.imgur.com/DM8Z1tf.png)
+
+[`jaoafa/MyMaid4` のリポジトリページ](https://github.com/jaoafa/MyMaid4) にアクセスし、ナビゲーションバーの `Issues` をクリックします。
+
+## 2. 送ろうとしている Issue と同じ/似たものがないか確認してください
+
+現在オープンな Issue の一覧が表示されます。同じか似た項目がないかどうか確認してください。
+
+## 3. 右上の New issue をクリックし、issue を作成します
+
+Issue ページの右上あたりに `New issue` という緑色のボタンがあります。これをクリックしてください。  
+そうすると、Issue の作成ページが開きます。
+
+![issueの作成](https://i.imgur.com/uANOcjA.png)
+
+`Title` に簡単なバグ報告・要望のタイトル、`Leave a comment` に具体的に説明した内容を記入してください。  
+`Leave a comment` では Markdown 記法が使え、また画像などもアップロードできます。
+
+確認後、 緑色のボタン `Submit new issue` で issue を投稿してください。
