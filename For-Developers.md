@@ -13,5 +13,5 @@
 5. ★動作確認を行う
    - ローカルテストサーバを利用する場合: [ローカルサーバでテストする](Test-with-Local-Server)
    - ZakuroHat テストサーバを利用する場合: [ZakuroHat でテストする](Test-with-ZakuroHat)
-6. [InteliJ IDEA 上でコミット・プッシュする](Git-Commit-For-InteliJ-IDEA)
-7. [プルリクエストを送信する](Pull-Request)
+6. ★[InteliJ IDEA 上でコミット・プッシュする](Git-Commit-For-InteliJ-IDEA)
+7. ★[プルリクエストを送信する](Pull-Request)
