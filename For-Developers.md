@@ -9,9 +9,10 @@
 1. [InteliJ IDEA Community をインストールする](Install-InteliJ-IDEA-Community)
 2. [MyMaid4 を開発するための初期設定を行う](Initial-Development-Settings)
 3. 開発者向けの基本資料 [CONTRIBUTING](https://github.com/jaoafa/MyMaid4/blob/master/CONTRIBUTING.md) を読む
-4. ★開発を行う: [開発を行うにあたって](In-Developing)
-5. ★動作確認を行う
+4. [ブランチを作成する](Create-Branch)
+5. ★開発を行う: [開発を行うにあたって](In-Developing)
+6. ★動作確認を行う
    - ローカルテストサーバを利用する場合: [ローカルサーバでテストする](Test-with-Local-Server)
    - ZakuroHat テストサーバを利用する場合: [ZakuroHat でテストする](Test-with-ZakuroHat)
-6. ★[InteliJ IDEA 上でコミット・プッシュする](Git-Commit-For-InteliJ-IDEA)
-7. ★[プルリクエストを送信する](Pull-Request)
+7. ★[InteliJ IDEA 上でコミット・プッシュする](Git-Commit-For-InteliJ-IDEA)
+8. ★[プルリクエストを送信する](Create-Pull-Request)
