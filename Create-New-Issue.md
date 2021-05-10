@@ -25,7 +25,12 @@ MyMaid4以外のリポジトリは以下の通りです。
 ## 3. 右上の New issue をクリックし、issue を作成します
 
 Issue ページの右上あたりに `New issue` という緑色のボタンがあります。これをクリックしてください。  
-そうすると、Issue の作成ページが開きます。
+そうすると、Issue のテンプレート選択ページが開きます。  
+目的にあった Issue テンプレートを選択しましょう。
+
+![issueテンプレートの選択](https://i.imgur.com/7vQqhP2.png)  
+
+`Get Started`ボタンを押して選択すると、Issue の作成ページが開きます。
 
 ![issueの作成](https://i.imgur.com/uANOcjA.png)
 
