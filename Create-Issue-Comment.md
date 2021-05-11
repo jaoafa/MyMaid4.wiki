@@ -2,7 +2,7 @@
 
 ## 1. リポジトリのページにアクセスし、Issue 一覧ページを開きます
 
-![リポジトリページ](https://i.imgur.com/DM8Z1tf.png)
+![](images/Create-Issue-Comment/issue-nav-btn.jpg)
 
 [`jaoafa/MyMaid4` のリポジトリページ](https://github.com/jaoafa/MyMaid4) にアクセスし、ナビゲーションバーの `Issues` をクリックします。
 
