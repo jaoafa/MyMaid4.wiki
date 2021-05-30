@@ -11,7 +11,7 @@ MyMaid4以外のリポジトリは以下の通りです。
 - [jaoafa/jMS-Resource-Pack](https://github.com/jaoafa/jMS-Resource-Pack): Minecraftサーバリソースパックのリポジトリ
 - [jaoafa/JDA-VCSpeaker](https://github.com/jaoafa/JDA-VCSpeaker): `#vc` の読み上げをする `VCSpeaker` のリポジトリ
 
-**GitHub アカウントがない場合は jao Minecraft Server 内で `/bug` コマンドを実行してバグ報告を行ってください。GitHub アカウントがある場合はなるべく Issue での報告をお願いします**
+**GitHub アカウントがない場合は jao Minecraft Server 内で `/bug` コマンドを実行してバグ報告を行ってください。GitHub アカウントがある場合はなるべく Issue での報告をお願いします**  
 Issueをどこのリポジトリに作ればいいか微妙な場合は、[jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server)のIssuesに作成して下さい。
 
 ## 1. リポジトリのページにアクセスし、Issue一覧ページを開きます
