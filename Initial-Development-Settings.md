@@ -8,6 +8,8 @@ IntelliJ IDEA をまだインストールしていない場合は、 [インス�
 
 [Java のインストールページ](https://java.com/ja/download/) にアクセスし、`同意して無料ダウンロードを開始` からダウンロード・インストールしてください。
 
+[Javajaotan2はこちらから(Java11)](https://www.oracle.com/jp/java/technologies/javase-jdk11-downloads.html)
+
 ## 1. GitHub 上で自分のアカウントに「フォーク」する
 
 複数人開発を行う場合一般的に「プルリクエスト」や「マージ」という手法を用いて作業を行うことになります。
