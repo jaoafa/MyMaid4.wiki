@@ -11,14 +11,17 @@ MyMaid4以外のリポジトリは以下の通りです。
 - [jaoafa/jMS-Resource-Pack](https://github.com/jaoafa/jMS-Resource-Pack): Minecraftサーバリソースパックのリポジトリ
 - [jaoafa/JDA-VCSpeaker](https://github.com/jaoafa/JDA-VCSpeaker): `#vc` の読み上げをする `VCSpeaker` のリポジトリ
 
-**GitHub アカウントがない場合は jao Minecraft Server 内で `/bug` コマンドを実行してバグ報告を行ってください。GitHub アカウントがある場合はなるべく Issue での報告をお願いします**  
+### GitHubアカウントがない場合
+**jao Minecraft Server 内で [`/bug` コマンド](https://jaoafa.github.io/MyMaid4Docs/#commands-bug)を実行**してバグ報告を行ってください。  
+### GitHubアカウントがある場合
+なるべく**Issueでの報告**をお願いします  
 Issueをどこのリポジトリに作ればいいか微妙な場合は、[jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server)のIssuesに作成して下さい。
 
 ## 1. リポジトリのページにアクセスし、Issue一覧ページを開きます
 
 ![リポジトリページ](https://i.imgur.com/DM8Z1tf.png)
 
-[`jaoafa/MyMaid4` のリポジトリページ](https://github.com/jaoafa/MyMaid4) にアクセスし、ナビゲーションバーの `Issues` をクリックします。
+[`jaoafa/MyMaid4` のリポジトリページ](https://github.com/jaoafa/MyMaid4) にアクセスし、ナビゲーションバーの [`Issues`](https://github.com/jaoafa/MyMaid4/issues) をクリックします。
 
 ## 2. 送ろうとしている Issue と同じ/似たものがないか確認してください
 
@@ -26,7 +29,7 @@ Issueをどこのリポジトリに作ればいいか微妙な場合は、[jaoaf
 
 ## 3. 右上の New issue をクリックし、issue を作成します
 
-Issue ページの右上あたりに `New issue` という緑色のボタンがあります。これをクリックしてください。  
+Issue ページの右上あたりに [`New issue`](https://github.com/jaoafa/MyMaid4/issues/new/choose) という緑色のボタンがあります。これをクリックしてください。  
 そうすると、Issue のテンプレート選択ページが開きます。  
 目的に合った Issue テンプレートを選択しましょう。
 
