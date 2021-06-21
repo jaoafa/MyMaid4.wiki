@@ -5,11 +5,13 @@
 
 MyMaid4以外のリポジトリは以下の通りです。
 
-- [jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server): jao Minecraft Server総合リポジトリ
-- [jaoafa/jaoweb](https://github.com/jaoafa/jaoweb): `jaoafa.com` Webサイトのリポジトリ
-- [jaoafa/jaoweb-docs](https://github.com/jaoafa/jaoweb-docs): `jaoafa.com` Webサイトの記事リポジトリ
-- [jaoafa/jMS-Resource-Pack](https://github.com/jaoafa/jMS-Resource-Pack): Minecraftサーバリソースパックのリポジトリ
-- [jaoafa/JDA-VCSpeaker](https://github.com/jaoafa/JDA-VCSpeaker): `#vc` の読み上げをする `VCSpeaker` のリポジトリ
+| リポジトリ                                                                    | 詳細                                            | Issueを送る                                                                               | 
+| ----------------------------------------------------------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------- | 
+| [jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server) | jao Minecraft Server総合リポジトリ              | [クリックしてIssue作成](https://github.com/jaoafa/jao-Minecraft-Server/issues/new/choose) | 
+| [jaoafa/jaoweb](https://github.com/jaoafa/jaoweb)                             | `jaoafa.com` Webサイトのリポジトリ              | [クリックしてIssue作成](https://github.com/jaoafa/jaoweb/issues/new/choose)               | 
+| [jaoafa/jaoweb-docs](https://github.com/jaoafa/jaoweb-docs)                   | `jaoafa.com` Webサイトの記事リポジトリ          | [クリックしてIssue作成](https://github.com/jaoafa/jaoweb-docs/issues/new/choose)          | 
+| [jaoafa/jMS-Resource-Pack](https://github.com/jaoafa/jMS-Resource-Pack)       | Minecraftサーバリソースパックのリポジトリ       | [クリックしてIssue作成](https://github.com/jaoafa/jMS-Resource-Pack/issues/new/choose)    | 
+| [jaoafa/JDA-VCSpeaker](https://github.com/jaoafa/JDA-VCSpeaker)               | `#vc` の読み上げをする `VCSpeaker` のリポジトリ | [クリックしてIssue作成](https://github.com/jaoafa/JDA-VCSpeaker/issues/new/choose)        | 
 
 ### GitHubアカウントがない場合
 **jao Minecraft Server 内で [`/bug` コマンド](https://jaoafa.github.io/MyMaid4Docs/#commands-bug)を実行**してバグ報告を行ってください。  
