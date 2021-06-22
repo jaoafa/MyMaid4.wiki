@@ -6,7 +6,7 @@
 
 ***
 
-#### [`👤利用者向け`](For-Users)  
+#### [`👤 利用者向け`](For-Users)  
 MyMaid4 を利用している方でバグ報告や要望を送りたい方は[こちら](For_Users)をご覧ください。  
-#### [`🔬開発者向け`](For_Developers)
+#### [`🔬 開発者向け`](For_Developers)
 MyMaid4 の開発に参加したい方は[こちら](For_Developers)をご覧ください。  
