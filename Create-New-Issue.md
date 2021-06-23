@@ -22,7 +22,14 @@ MyMaid4以外のリポジトリは以下の通りです。
 **jao Minecraft Server 内で [`/bug` コマンド](https://jaoafa.github.io/MyMaid4Docs/#commands-bug)を実行**してバグ報告を行ってください。  
 ### GitHubアカウントがある場合
 なるべく**Issueでの報告**をお願いします  
-Issueをどこのリポジトリに作ればいいか微妙な場合は、[jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server)のIssuesに作成して下さい。
+Issueをどこのリポジトリに作ればいいか微妙な場合は、[jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server)のIssuesに作成して下さい。  
+こちらから報告することもできます。
+| MyMaidにIssueを作る                                             |                                    |                                                                                                                                          | 
+| :-------------------------------------------------------------- | :--------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------: | 
+| **😫 不具合報告 - Bug report**                                | 不具合を見つけた場合               | [`この種類で報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%F0%9F%90%9Bbug&template=bug-report.md&title=)       | 
+| **✨ 新機能・新コマンド提案・要望 - Enhancement**               | 新しい機能・コマンドの提案や要望   | [`この種類で報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%9C%A8enhancement&template=enhancement.md&title=) | 
+| **📝 既存機能・コマンドの強化・改善提案・要望 - Improvement** | 既存の機能の強化・改善の提案や要望 | [`この種類で報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%99%BBimprovement&template=improvement.md&title=) | 
+| **❓ 質問 - Question**                                          | MyMaid4に関する質問                | [`この種類で報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%9D%93question&template=question.md&title=)       | 
 
 ***
 
