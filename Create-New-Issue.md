@@ -26,10 +26,10 @@ Issueをどこのリポジトリに作ればいいか微妙な場合は、[jaoaf
 こちらから報告することもできます。
 | MyMaidにIssueを作る                                             |                                    |                                                                                                                                          | 
 | :-------------------------------------------------------------- | :--------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------: | 
-| **😫 不具合報告 - Bug report**                                | 不具合を見つけた場合               | [`📢この種類で報告`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%F0%9F%90%9Bbug&template=bug-report.md&title=)       | 
-| **✨ 新機能・新コマンド提案・要望 - Enhancement**               | 新しい機能・コマンドの提案や要望   | [`📢この種類で報告`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%9C%A8enhancement&template=enhancement.md&title=) | 
-| **📝 既存機能・コマンドの強化・改善提案・要望 - Improvement** | 既存の機能の強化・改善の提案や要望 | [`📢この種類で報告`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%99%BBimprovement&template=improvement.md&title=) | 
-| **❓ 質問 - Question**                                          | MyMaid4に関する質問                | [`📢この種類で報告`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%9D%93question&template=question.md&title=)       | 
+| **😫 不具合報告 - Bug report**                                | 不具合を見つけた場合               | [`📢報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%F0%9F%90%9Bbug&template=bug-report.md&title=)       | 
+| **✨ 新機能・新コマンド提案・要望 - Enhancement**               | 新しい機能・コマンドの提案や要望   | [`📢報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%9C%A8enhancement&template=enhancement.md&title=) | 
+| **📝 既存機能・コマンドの強化・改善提案・要望 - Improvement** | 既存の機能の強化・改善の提案や要望 | [`📢報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%99%BBimprovement&template=improvement.md&title=) | 
+| **❓ 質問 - Question**                                          | MyMaid4に関する質問                | [`📢報告する`](https://github.com/jaoafa/MyMaid4/issues/new?assignees=&labels=%E2%9D%93question&template=question.md&title=)       | 
 
 ***
 
